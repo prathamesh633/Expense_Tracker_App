@@ -7,19 +7,19 @@ A full-stack personal finance application to track income and expenses, built wi
 ## 📸 Screenshots
 
 ### 🔐 Login
-![Login Page](../screenshots/login.png)
+![Login Page](screenshots/login.png)
 
 ### 📝 Register
-![Register Page](../screenshots/register.png)
+![Register Page](screenshots/register.png)
 
 ### 📊 Dashboard
-![Dashboard](../screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard.png)
 
 ### ➕ Add Transaction
-![Add Transaction](../screenshots/add_transaction.png)
+![Add Transaction](screenshots/add_transaction.png)
 
 ### 📈 Dashboard with Data
-![Dashboard with Transactions](../screenshots/dashboard_with_data.png)
+![Dashboard with Transactions](screenshots/dashboard_with_data.png)
 
 ---
 
